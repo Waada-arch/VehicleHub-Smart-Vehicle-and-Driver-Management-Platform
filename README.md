@@ -42,7 +42,7 @@ VehicleHub replaces scattered vehicle and driver information with one organized,
 ## Project Structure
 
 ```text
-vehicle_order/
+VehicleHub-Smart-Vehicle-and-Driver-Management-Platform/
 ├── manage.py
 ├── order/
 │   ├── settings.py
@@ -68,8 +68,8 @@ vehicle_order/
 ### Installation
 
 ```bash
-git clone https://github.com/Waada-arch/vehicle_order.git
-cd vehicle_order
+git clone https://github.com/Waada-arch/VehicleHub-Smart-Vehicle-and-Driver-Management-Platform.git
+cd VehicleHub-Smart-Vehicle-and-Driver-Management-Platform
 ```
 
 Create and activate a virtual environment:
