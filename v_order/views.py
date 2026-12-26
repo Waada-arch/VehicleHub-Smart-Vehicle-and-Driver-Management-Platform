@@ -84,3 +84,4 @@ def contact(request):
 def info(request):
     # Pass any additional context if needed
     return render(request, 'info.html')
+
